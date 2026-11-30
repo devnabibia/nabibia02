@@ -4,7 +4,9 @@ import {
 	MARTPRO_LINK,
 	WISDOM_TCP_LINK,
 	CLOUD_MESSAGING_LINK,
-	MICROSERVICES_LINK
+	MICROSERVICES_LINK,
+	FURSA_LINK,
+	OPTECHLS_LINK
 } from '#lib/constants/links';
 
 export type ProjectBadge = 'gallery' | 'productivity' | 'finance' | 'ecommerce' | null;
@@ -59,6 +61,27 @@ export const projects: Project[] = [
 		image: ''
 	},
 	{
+		title: 'Fursa',
+		scope:
+			'A Kenyan job platform where job seekers discover matching vacancies, apply and track applications, while employers post jobs, shortlist candidates and schedule interviews.',
+		story: '',
+		stack: ['Go', 'React', 'TypeScript', 'PostgreSQL', 'SMS'],
+		link: FURSA_LINK,
+		badge: null,
+		image: '',
+		featured: true
+	},
+	{
+		title: 'OptechLS',
+		scope:
+			'A lightweight shop and order-management application with product stock, customer order tracking and owner notifications.',
+		story: '',
+		stack: ['Go', 'React', 'TypeScript'],
+		link: OPTECHLS_LINK,
+		badge: null,
+		image: ''
+	},
+	{
 		title: 'Wisdom TCP Server',
 		scope:
 			'A TCP server with DDoS protection using Proof of Work (PoW) that serves random quotes.',
@@ -66,7 +89,7 @@ export const projects: Project[] = [
 		stack: ['TCP', 'Proof of Work', 'DDoS protection'],
 		link: WISDOM_TCP_LINK,
 		badge: null,
-		image: '',
+		image: ''
 	},
 	{
 		title: 'Cloud Messaging App',
