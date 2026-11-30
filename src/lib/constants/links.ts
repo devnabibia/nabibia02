@@ -10,6 +10,8 @@ export const MICROSERVICES_LINK = 'https://github.com/devnabibia/microservices';
 export const INVOICER_LINK = 'https://github.com/devnabibia/invoicer';
 export const WSCHAT_LINK = 'https://github.com/devnabibia/wschat';
 export const MARTPRO_LINK = 'https://github.com/devnabibia/MartPro';
+export const FURSA_LINK = 'https://github.com/devnabibia/Fursa';
+export const OPTECHLS_LINK = 'https://github.com/devnabibia/optechLs';
 export const SITE_URL = '[SITE_URL_PLACEHOLDER]';
 
 export function isLinkReady(url: string): boolean {
