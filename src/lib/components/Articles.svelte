@@ -7,8 +7,9 @@
 	<div class="scroll-reveal" use:scrollReveal>
 		<p class="section-eyebrow reveal-child mb-2" style="--child-i: 0">writing</p>
 		<p class="reveal-child mb-6 max-w-[520px] text-[13px] leading-[1.65] text-ink-mid" style="--child-i: 1">
-			Technical writing across Smashing Magazine, Frontend Mentor, OpenReplay, and Turing — practical
-			guides on React, TypeScript, and modern web development.
+			Notes and tutorials on backend engineering, Go, Node.js, APIs, authentication, and the things I learn while building software.
+			Read more on
+			<a href="https://medium.com/@devnabibia" target="_blank" rel="noopener noreferrer" class="text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent-warm">Medium</a>.
 		</p>
 
 		<ul class="flex flex-col gap-3">
