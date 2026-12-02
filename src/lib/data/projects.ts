@@ -6,7 +6,8 @@ import {
 	CLOUD_MESSAGING_LINK,
 	MICROSERVICES_LINK,
 	FURSA_LINK,
-	OPTECHLS_LINK
+	OPTECHLS_LINK,
+	FINANCE_TRACKER_LINK
 } from '#lib/constants/links';
 
 export type ProjectBadge = 'gallery' | 'productivity' | 'finance' | 'ecommerce' | null;
@@ -28,6 +29,17 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+	{
+		title: 'Finance Tracker',
+		scope:
+			'A personal finance application for tracking accounts in one place and gaining insights into spending and overall financial health.',
+		story: '',
+		stack: ['React', 'JavaScript', 'Bootstrap', 'Axios'],
+		link: FINANCE_TRACKER_LINK,
+		badge: 'finance',
+		image: '',
+		featured: true
+	},
 	{
 		title: 'Invoicer',
 		scope:
