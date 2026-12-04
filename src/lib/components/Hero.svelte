@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { CV_LINK, isLinkReady } from '#lib/constants/links';
 
-	const line1 = ['Building', 'backend', 'systems'];
-	const line2 = ['that', 'last.'];
+	const line1 = ['Engineering', 'backend'];
+	const line2 = ['systems', 'that', 'last.'];
 	const wordCount = line1.length + line2.length;
 </script>
 
@@ -11,7 +11,7 @@
 	class="mx-auto max-w-[720px] bg-bg px-5 pt-28 pb-16 sm:px-6 sm:pt-32 sm:pb-20"
 	style="--word-count: {wordCount}"
 >
-	<p class="hero-eyebrow section-eyebrow mb-5">Software Developer · Nairobi, Kenya</p>
+	<p class="hero-eyebrow section-eyebrow mb-5">Backend Engineer · Nairobi, Kenya</p>
 
 	<h1 class="mb-6 font-serif text-[28px] leading-[1.15] text-ink sm:text-[34px] lg:text-[42px]">
 		<span class="block">
@@ -32,8 +32,8 @@
 		</span>
 	</h1>
 
-	<p class="hero-body mb-8 max-w-[440px] text-[14px] leading-[1.75] text-ink-mid">
-		Software developer with a heavy focus on backend development and system design. I build payment, real-time messaging and point-of-sale systems in Go.
+	<p class="hero-body mb-8 max-w-[460px] text-[14px] leading-[1.75] text-ink-mid">
+		I build backend systems for payments, finance, commerce and real-time communication — turning complex workflows into reliable software with Go, databases and modern web technologies.
 	</p>
 
 	<div class="flex flex-col gap-3 sm:flex-row sm:gap-4">
