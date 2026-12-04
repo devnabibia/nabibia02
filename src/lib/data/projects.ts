@@ -30,55 +30,49 @@ export interface Project {
 
 export const projects: Project[] = [
 	{
+		title: 'WSChat',
+		scope:
+			'A real-time communication platform built around Go and WebSockets, with user accounts and live messaging. Voice and video calling are part of the ongoing product work.',
+		story:
+			'Focused on dependable real-time delivery, connection management and a production-ready backend, with a typed web client and deployment workflow.',
+		stack: ['Go', 'WebSockets', 'TypeScript', 'PostgreSQL', 'WebRTC'],
+		link: WSCHAT_LINK,
+		badge: null,
+		image: '',
+		featured: true
+	},
+	{
 		title: 'Finance Tracker',
 		scope:
-			'A personal finance application for tracking accounts in one place and gaining insights into spending and overall financial health.',
-		story: '',
-		stack: ['React', 'JavaScript', 'Bootstrap', 'Axios'],
+			'A personal finance application for managing accounts, recording transactions and understanding spending through a clean dashboard.',
+		story:
+			'Built with a Go API and Svelte frontend, with PostgreSQL-backed persistence and a deployment setup designed for public access.',
+		stack: ['Go', 'Svelte', 'TypeScript', 'PostgreSQL'],
 		link: FINANCE_TRACKER_LINK,
 		badge: 'finance',
 		image: '',
 		featured: true
 	},
 	{
-		title: 'Invoicer',
+		title: 'Fursa',
 		scope:
-			'Send invoices, let customers pay with M-Pesa from a link, get marked paid automatically, and remind late payers by SMS and email.',
+			'A Kenya-focused jobs platform connecting job seekers with employers through vacancy discovery, applications and recruitment workflows.',
 		story:
-			'Built for freelancers and small shops who lose money to late payments. One Go program with no dependencies and a built-in Safaricom simulator, so every payment path can be tried without credentials.',
-		stack: ['Go', 'M-Pesa', 'SMS & email reminders'],
-		link: INVOICER_LINK,
+			'Designed around practical local hiring needs, with a Go backend, Svelte interface and persistent application data.',
+		stack: ['Go', 'Svelte', 'TypeScript', 'PostgreSQL'],
+		link: FURSA_LINK,
 		badge: null,
 		image: '',
 		featured: true
 	},
 	{
-		title: 'wschat',
+		title: 'TouchIn',
 		scope:
-			'A WebSocket pub/sub server in Go with presence and fan-out, a typed TypeScript client and a browser demo, all in one binary.',
-		story: '',
-		stack: ['Go', 'WebSockets', 'TypeScript'],
-		link: WSCHAT_LINK,
-		badge: null,
-		image: ''
-	},
-	{
-		title: 'MartPro',
-		scope:
-			'A point-of-sale and inventory system: barcode checkout, discounts and tax, cash, card and mobile-money payments, low-stock alerts and sales reports.',
-		story: '',
-		stack: ['Go', 'React', 'TypeScript'],
-		link: MARTPRO_LINK,
-		badge: null,
-		image: ''
-	},
-	{
-		title: 'Fursa',
-		scope:
-			'A Kenyan job platform where job seekers discover matching vacancies, apply and track applications, while employers post jobs, shortlist candidates and schedule interviews.',
-		story: '',
-		stack: ['Go', 'React', 'TypeScript', 'PostgreSQL', 'SMS'],
-		link: FURSA_LINK,
+			'A multi-branch inventory management API for products, stock movements, sales, branches and operational reporting.',
+		story:
+			'Built with Go and SQLite, with an emphasis on clear API boundaries and business workflows across multiple branches.',
+		stack: ['Go', 'SQLite', 'REST API'],
+		link: 'https://github.com/devnabibia/TouchIn',
 		badge: null,
 		image: '',
 		featured: true
@@ -86,19 +80,42 @@ export const projects: Project[] = [
 	{
 		title: 'OptechLS',
 		scope:
-			'A lightweight shop and order-management application with product stock, customer order tracking and owner notifications.',
+			'A lightweight shop and order-management application for maintaining product stock, tracking customer orders and notifying the shop owner.',
+		story:
+			'The interface is being refined with Svelte, with the focus on making everyday shop operations straightforward.',
+		stack: ['Svelte', 'TypeScript', 'E-commerce'],
+		link: OPTECHLS_LINK,
+		badge: 'ecommerce',
+		image: ''
+	},
+	{
+		title: 'Invoicer',
+		scope:
+			'An invoicing tool for freelancers and small businesses, with M-Pesa payment links, automatic payment updates and SMS/email reminders.',
+		story:
+			'Built as a Go application with a Safaricom payment simulator so payment flows can be tested without live credentials.',
+		stack: ['Go', 'M-Pesa', 'SMS', 'Email'],
+		link: INVOICER_LINK,
+		badge: null,
+		image: '',
+		featured: true
+	},
+	{
+		title: 'MartPro',
+		scope:
+			'A point-of-sale and inventory system with barcode checkout, discounts, tax, multiple payment methods, low-stock alerts and sales reports.',
 		story: '',
 		stack: ['Go', 'React', 'TypeScript'],
-		link: OPTECHLS_LINK,
+		link: MARTPRO_LINK,
 		badge: null,
 		image: ''
 	},
 	{
 		title: 'Wisdom TCP Server',
 		scope:
-			'A TCP server with DDoS protection using Proof of Work (PoW) that serves random quotes.',
+			'A TCP server that uses Proof of Work (PoW) as a resource-cost mechanism to help protect access while serving random quotes.',
 		story: '',
-		stack: ['TCP', 'Proof of Work', 'DDoS protection'],
+		stack: ['Go', 'TCP', 'Proof of Work'],
 		link: WISDOM_TCP_LINK,
 		badge: null,
 		image: ''
@@ -106,16 +123,16 @@ export const projects: Project[] = [
 	{
 		title: 'Cloud Messaging App',
 		scope:
-			'A cloud messaging app that provides its credentials using Application Default Credentials (ADC).',
+			'A cloud messaging application that uses Application Default Credentials (ADC) to access cloud services.',
 		story: '',
-		stack: ['Messaging', 'ADC'],
+		stack: ['Cloud Messaging', 'Application Default Credentials'],
 		link: CLOUD_MESSAGING_LINK,
 		badge: null,
 		image: ''
 	},
 	{
 		title: 'Microservices',
-		scope: 'A microservices project. See the repository for the details.',
+		scope: 'A project exploring service decomposition and communication between independently deployable components.',
 		story: '',
 		stack: ['Microservices'],
 		link: MICROSERVICES_LINK,
