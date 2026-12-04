@@ -3,13 +3,7 @@
 	import favicon from '#lib/assets/favicon.svg';
 	import { onMount } from 'svelte';
 	import { initTheme } from '#lib/stores/theme.svelte';
-	import {
-		GITHUB_LINK,
-		LINKEDIN_LINK,
-		SITE_URL,
-		EMAIL,
-		isLinkReady
-	} from '#lib/constants/links';
+	import { GITHUB_LINK, SITE_URL, EMAIL, isLinkReady } from '#lib/constants/links';
 
 	let { children } = $props();
 
@@ -18,31 +12,27 @@
 	});
 
 	const siteReady = isLinkReady(SITE_URL);
-	const githubReady = isLinkReady(GITHUB_LINK);
-	const linkedinReady = isLinkReady(LINKEDIN_LINK);
-
-	const sameAs = [githubReady ? GITHUB_LINK : null, linkedinReady ? LINKEDIN_LINK : null].filter(
-		(link): link is string => link !== null
-	);
-
 	const jsonLd = {
 		'@context': 'https://schema.org',
-		'@type': 'Person',
-		name: 'Dennis Nangendo',
-		jobTitle: 'Software Developer',
+		'@type': 'Organization',
+		name: 'Devnabibia',
+		description: 'Independent software venture building practical digital products and custom software.',
 		...(siteReady ? { url: SITE_URL } : {}),
 		email: EMAIL,
+		founder: {
+			'@type': 'Person',
+			name: 'Dennis Nangendo'
+		},
 		address: {
 			'@type': 'PostalAddress',
-			addressLocality: 'Nairobi',
-			addressCountry: 'Kenya'
+			addressCountry: 'KE'
 		},
-		...(sameAs.length > 0 ? { sameAs } : {})
+		sameAs: [GITHUB_LINK]
 	};
 </script>
 
 <svelte:head>
-	<title>Dennis Nangendo — Software Developer</title>
+	<title>Devnabibia | Software for people building what’s next</title>
 	<link rel="icon" href={favicon} />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
@@ -52,31 +42,26 @@
 	/>
 	<meta
 		name="description"
-		content="Dennis Nangendo is a software developer in Nairobi, Kenya, focused on backend development and system design: Go services, real-time WebSocket messaging and M-Pesa payment tools."
+		content="Devnabibia builds practical software products and custom digital solutions for individuals, startups and businesses in Kenya and beyond."
 	/>
-	<meta
-		name="keywords"
-		content="Dennis Nangendo, Software Developer, Backend Developer, Go, System design, Nairobi, Kenya"
-	/>
-	<meta property="og:title" content="Dennis Nangendo — Software Developer" />
+	<meta name="keywords" content="Devnabibia, software development, custom software, backend engineering, Kenya, SaaS products" />
+	<meta property="og:title" content="Devnabibia | Software for people building what’s next" />
 	<meta
 		property="og:description"
-		content="Backend development and system design in Go. Based in Nairobi, Kenya."
+		content="Explore our software products and work with us on custom software, backend engineering and cloud solutions."
 	/>
 	<meta property="og:type" content="website" />
 	{#if siteReady}
 		<meta property="og:url" content={SITE_URL} />
-	{/if}
-	<meta name="twitter:card" content="summary" />
-	<meta name="twitter:title" content="Dennis Nangendo — Software Developer" />
-	<meta
-		name="twitter:description"
-		content="Backend development and system design in Go. Based in Nairobi, Kenya."
-	/>
-	{#if siteReady}
 		<link rel="canonical" href={SITE_URL} />
 	{/if}
-	{@html `<script type="application/ld+json">${JSON.stringify(jsonLd)}<\/script>`}
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content="Devnabibia | Software for people building what’s next" />
+	<meta
+		name="twitter:description"
+		content="Practical software products and custom digital solutions for businesses and people building what’s next."
+	/>
+	{@html `<script type="application/ld+json">${JSON.stringify(jsonLd)}<\\/script>`}
 </svelte:head>
 
 {@render children()}
