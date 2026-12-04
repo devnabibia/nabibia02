@@ -61,7 +61,7 @@
 		name="twitter:description"
 		content="Practical software products and custom digital solutions for businesses and people building what’s next."
 	/>
-	{@html `<script type="application/ld+json">${JSON.stringify(jsonLd)}<\\/script>`}
+	{@html `<script type="application/ld+json">${JSON.stringify(jsonLd)}<\/script>`}
 </svelte:head>
 
 {@render children()}
