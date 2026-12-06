@@ -13,6 +13,7 @@ export const MARTPRO_LINK = 'https://github.com/devnabibia/MartPro';
 export const FURSA_LINK = 'https://github.com/devnabibia/Fursa';
 export const OPTECHLS_LINK = 'https://github.com/devnabibia/optechLs';
 export const FINANCE_TRACKER_LINK = 'https://github.com/devnabibia/finance_tracker';
+export const CARD_APPLICATION_LINK = 'https://github.com/devnabibia/Card_application';
 export const SITE_URL = 'https://www.nabibia.co.ke';
 
 export function isLinkReady(url: string): boolean {
