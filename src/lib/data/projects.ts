@@ -7,7 +7,8 @@ import {
 	MICROSERVICES_LINK,
 	FURSA_LINK,
 	OPTECHLS_LINK,
-	FINANCE_TRACKER_LINK
+	FINANCE_TRACKER_LINK,
+	CARD_APPLICATION_LINK
 } from '#lib/constants/links';
 
 export type ProjectBadge = 'gallery' | 'productivity' | 'finance' | 'ecommerce' | null;
@@ -132,11 +133,26 @@ export const projects: Project[] = [
 	},
 	{
 		title: 'Microservices',
-		scope: 'A project exploring service decomposition and communication between independently deployable components.',
-		story: '',
-		stack: ['Microservices'],
+		scope:
+			'A Go-based distributed-systems project exploring how an application can be divided into focused services with clear boundaries and service-to-service communication.',
+		story:
+			'Built as a hands-on study of microservice architecture, containerized development and the operational concerns involved in running multiple services.',
+		stack: ['Go', 'Docker', 'Microservices', 'REST APIs'],
 		link: MICROSERVICES_LINK,
 		badge: null,
-		image: ''
+		image: '',
+		featured: true
+	},
+	{
+		title: 'Card Application',
+		scope:
+			'A card-management and transaction application for creating and managing cards, viewing card details and processing card transactions.',
+		story:
+			'Built with a Go backend and containerized supporting services, including Redis and MySQL, to explore reliable API and transaction workflows.',
+		stack: ['Go', 'Redis', 'MySQL', 'Docker', 'REST API'],
+		link: CARD_APPLICATION_LINK,
+		badge: 'finance',
+		image: '',
+		featured: true
 	}
 ];
