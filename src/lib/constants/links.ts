@@ -14,6 +14,10 @@ export const FURSA_LINK = 'https://github.com/devnabibia/Fursa';
 export const OPTECHLS_LINK = 'https://github.com/devnabibia/optechLs';
 export const FINANCE_TRACKER_LINK = 'https://github.com/devnabibia/finance_tracker';
 export const CARD_APPLICATION_LINK = 'https://github.com/devnabibia/Card_application';
+export const PAYNEXA_LINK = 'https://github.com/devnabibia/PayNexa';
+export const SOKOLINK_LINK = 'https://github.com/devnabibia/sokolink';
+export const KESTREL_LINK = 'https://github.com/devnabibia/kestrel';
+export const MICROLEND_LINK = 'https://github.com/devnabibia/MicroLend';
 export const SITE_URL = 'https://www.nabibia.co.ke';
 
 export function isLinkReady(url: string): boolean {
