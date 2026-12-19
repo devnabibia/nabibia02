@@ -8,7 +8,11 @@ import {
 	FURSA_LINK,
 	OPTECHLS_LINK,
 	FINANCE_TRACKER_LINK,
-	CARD_APPLICATION_LINK
+	CARD_APPLICATION_LINK,
+	PAYNEXA_LINK,
+	SOKOLINK_LINK,
+	KESTREL_LINK,
+	MICROLEND_LINK
 } from '#lib/constants/links';
 
 export type ProjectBadge = 'gallery' | 'productivity' | 'finance' | 'ecommerce' | null;
@@ -67,13 +71,13 @@ export const projects: Project[] = [
 		featured: true
 	},
 	{
-		title: 'TouchIn',
+		title: 'Inventra',
 		scope:
 			'A multi-branch inventory management API for products, stock movements, sales, branches and operational reporting.',
 		story:
 			'Built with Go and SQLite, with an emphasis on clear API boundaries and business workflows across multiple branches.',
 		stack: ['Go', 'SQLite', 'REST API'],
-		link: 'https://github.com/devnabibia/TouchIn',
+		link: 'https://github.com/devnabibia/Inventra',
 		badge: null,
 		image: '',
 		featured: true
@@ -155,4 +159,53 @@ export const projects: Project[] = [
 		image: '',
 		featured: true
 	}
+	{
+		title: 'PayNexa',
+		scope:
+			'A Rust-based payment orchestration and reconciliation API that models organisations, payment providers, invoices, payments and signed event records, with sandbox adapters for M-Pesa, Airtel and cards.',
+		story:
+			'Explores provider abstraction, idempotent payment requests and reconciliation workflows. The repository documents remaining production work, including live provider integrations and reliable webhook delivery.',
+		stack: ['Rust', 'Axum', 'Tokio', 'PostgreSQL', 'REST API'],
+		link: PAYNEXA_LINK,
+		badge: 'finance',
+		image: '',
+		featured: true
+	},
+	{
+		title: 'SokoLink',
+		scope:
+			'An agricultural logistics platform for matching farmers’ produce with buyers, transporters and cold-storage facilities before produce spoils.',
+		story:
+			'Combines a Go API, Rust matching engine and React dashboard. PostgreSQL is the source of truth, with NATS events and Redis geospatial indexing supporting dispatch workflows.',
+		stack: ['Go', 'Rust', 'React', 'TypeScript', 'PostgreSQL', 'Redis', 'NATS'],
+		link: SOKOLINK_LINK,
+		badge: null,
+		image: '',
+		featured: true
+	},
+	{
+		title: 'Kestrel',
+		scope:
+			'A security monitoring and threat-detection system that ingests server events, correlates suspicious activity into alerts and streams incidents to a live analyst dashboard.',
+		story:
+			'Uses a Go ingestion and correlation core, a Rust detection engine and a Go log shipper for sources such as nginx and SSH authentication logs.',
+		stack: ['Go', 'Rust', 'React', 'TypeScript', 'SSE', 'Cybersecurity'],
+		link: KESTREL_LINK,
+		badge: null,
+		image: '',
+		featured: true
+	},
+	{
+		title: 'MicroLend',
+		scope:
+			'A microfinance loan-management system for borrower onboarding, loan applications, approvals, disbursements, repayment schedules, arrears tracking and portfolio reporting.',
+		story:
+			'Built with a Go REST API and React frontend, with role-based workflows, audit trails and persistence adapters for PostgreSQL, Firestore and local development.',
+		stack: ['Go', 'React', 'TypeScript', 'PostgreSQL', 'Firebase', 'REST API'],
+		link: MICROLEND_LINK,
+		badge: 'finance',
+		image: '',
+		featured: true
+	}
+
 ];
