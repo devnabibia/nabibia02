@@ -158,7 +158,7 @@ export const projects: Project[] = [
 		badge: 'finance',
 		image: '',
 		featured: true
-	}
+	},
 	{
 		title: 'PayNexa',
 		scope:
